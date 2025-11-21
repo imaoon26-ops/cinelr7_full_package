@@ -1,0 +1,35 @@
+
+Recommended Bill of Materials for iFlight CineLR 7" Full-Auto Thermal Inspection Build
+---------------------------------------------------------------------------------------
+Frame & Airframe:
+- iFlight CineLR 7 Frame Kit (your chosen frame)
+
+Flight Controller & Navigation:
+- Pixhawk 6C Mini (Holybro) or Matek H743-Slim (if preferring lighter)
+- GPS + Compass: Here M9N (or BN-880 if budget constrained)
+- Power Module (compatible with Pixhawk) or Voltage/Current sensor (Holybro power module)
+
+Companion Computer & Cameras:
+- Raspberry Pi 5 (8GB)
+- Raspberry Pi Camera Module 3 - 12MP AF Visible, 75°
+- Grove MLX90640 55° Thermal Array (or equivalent)
+
+Power & Distribution:
+- 9V-36V to 5V 5A Buck Converter (for Pi)
+- 52Pi PD Power Expansion Board for Pi 5 (optional but convenient)
+- XT60 power leads, XT60 loop key, power distribution board (PDB) for motors/FC
+
+Motors / Propulsion:
+- Motors suitable for 7" prop (choose motors with recommended KV for 6S)
+- ESCs 4-in-1 or individual supporting 6S (BLHeli_32 or similar)
+- Propellers 7" (2-blade or 3-blade as preferred)
+
+Telemetry & Safety:
+- Telemetry radio (SiK or RFD900) or WiFi telemetry via ESP32
+- RTL kill switch, buzzer, safety LED
+- Spare batteries (3-4), charger
+
+Mechanical & Misc:
+- 3D printed TPU mount for Pi + MLX90640 + Camera (I provide STL placeholder)
+- Vibration-damping mounts for Pixhawk (soft rubber)
+- M3/M4 screws, nylon standoffs, zip ties

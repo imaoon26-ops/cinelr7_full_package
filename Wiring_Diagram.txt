@@ -1,0 +1,19 @@
+
+Wiring & Connections (summary)
+------------------------------
+Power:
+- Battery (6S) -> PDB -> ESCs & Motors
+- Battery (6S) -> Power Module (Holybro) -> Pixhawk power input
+- Battery (6S) -> Buck converter (9-36V to 5V 5A) -> 52Pi PD -> Raspberry Pi 5 5V input
+
+Pixhawk <-> Raspberry Pi (MAVLink):
+- Pixhawk TELEM2 TX -> Raspberry Pi UART RX (GPIO15, /dev/ttyAMA0 or ttyAMA1)
+- Pixhawk TELEM2 RX -> Raspberry Pi UART TX (GPIO14)
+- GND between Pixhawk and Pi must be common
+
+Camera connections:
+- Raspberry Pi Camera Module 3 -> Pi CSI connector (use ribbon cable)
+- MLX90640 -> Pi I2C (SDA = GPIO2, SCL = GPIO3). Use level shifting if sensor operates at different voltage.
+
+GPS:
+- GPS module (M9N) to Pixhawk GPS port (with 4-pin JST-SR) + mount on mast ~6-10cm above frame for best reception

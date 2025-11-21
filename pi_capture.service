@@ -1,0 +1,15 @@
+
+[Unit]
+Description=Pi MAVLink Capture Service
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/pi/pi_mavlink_capture.py --serial /dev/ttyAMA1 --baud 115200 --outdir /home/pi/captures
+WorkingDirectory=/home/pi
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+User=pi
+
+[Install]
+WantedBy=multi-user.target

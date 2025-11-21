@@ -1,0 +1,27 @@
+{
+  "fileType": "plan",
+  "groundStation": "QGroundControl",
+  "version": 1,
+  "vehicleType": "Quadrotor",
+  "mission": {
+    "cruiseSpeed": 4.0,
+    "hoverSpeed": 1.0,
+    "items": [
+      {
+        "command": 16,
+        "params": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "frame": 3,
+        "autoContinue": true,
+        "type": "SimpleItem"
+      }
+    ]
+  }
+}
